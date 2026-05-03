@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1777793700.589671005, "rt":0.43, "ut":0.26, "st":0.16}}
+{"vcselab":{"timestamp_begin":1777793701.100257533, "rt":0.39, "ut":0.30, "st":0.10}}
+{"link":{"timestamp_begin":1777793701.548098871, "rt":0.27, "ut":0.20, "st":0.08}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1777793700.076002134}
+{"VCS_COMP_START_TIME": 1777793700.076002134}
+{"VCS_COMP_END_TIME": 1777793701.937530819}
+{"VCS_USER_OPTIONS": "-sverilog mem_pkg.sv mem_if.sv my_mem.sv test.sv top.sv -o simv -debug_access+all"}
+{"vcs1": {"peak_mem": 331080}}
+{"stitch_vcselab": {"peak_mem": 226568}}

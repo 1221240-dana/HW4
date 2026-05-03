@@ -1,0 +1,29 @@
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  3 10:40 2026
+@250: Generated transaction - addr=3524  data_in=81
+@250: Generated transaction - addr=7b0d  data_in=8d
+@250: Generated transaction - addr=e301  data_in=d
+@250: Generated transaction - addr=57ed  data_in=8c
+@250: Generated transaction - addr=84c5  data_in=aa
+@250: Generated transaction - addr=d612  data_in=8f
+@250: Generated transaction - addr=7ae8  data_in=c5
+@250: Generated transaction - addr=582d  data_in=65
+@250: Generated transaction - addr=2280  data_in=20
+@250: Generated transaction - addr=3e96  data_in=13
+@2650: data_out = 81
+@2950: data_out = 8d
+@3250: data_out = 10d
+@3550: data_out = 18c
+@3850: data_out = aa
+@4150: data_out = 18f
+@4450: data_out = c5
+@4750: data_out = 65
+@5050: data_out = 120
+@5350: data_out = 113
+@5350: Total errors = 0
+$finish at simulation time                 5350
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5350
+CPU Time:      0.340 seconds;       Data structure size:   0.0Mb
+Sun May  3 10:40:50 2026

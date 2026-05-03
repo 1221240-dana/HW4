@@ -1,0 +1,5 @@
+{"vcs1":{"timestamp_begin":1777793127.235792802, "rt":0.16, "ut":0.10, "st":0.06}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1777793126.649958666}
+{"VCS_COMP_START_TIME": 1777793126.649958666}
+{"VCS_COMP_END_TIME": 1777793127.444241656}
+{"VCS_USER_OPTIONS": "-sverilog mem_pkg.sv mem_if.sv my_mem.sv test.sv top.sv -o simv -gui"}
